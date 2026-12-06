@@ -1,0 +1,45 @@
+{
+  "inputs": {
+    "label": "manual_zero_loss_test",
+    "protocol": "LINUX_TCP",
+    "num_trials": 1,
+    "start_time": "2026-11-21 16:42:46",
+    "data_size": 10000000,
+    "cca": "cubic",
+    "pep": false,
+    "topology": "two_segment",
+    "delay1_ms": 20,
+    "delay2_ms": 20,
+    "bw1_mbps": 10,
+    "bw2_mbps": 10,
+    "loss1_percent": "0",
+    "loss2_percent": "0",
+    "qdisc": "red",
+    "dynamic_profile": "constant",
+    "dynamic_mean_percent": 0.0,
+    "dynamic_sd_percentage_points": 0.0,
+    "dynamic_interval_s": 1.0,
+    "dynamic_seed": 42,
+    "dynamic_rho": 0.8,
+    "dynamic_segment": "near"
+  },
+  "outputs": [
+    {
+      "success": true,
+      "additional_data": {
+        "dynamic_loss_trace": "out/manual_zero_loss_test/loss_trace_trial_001.csv",
+        "scheduled_loss_samples": 10,
+        "realized_schedule_mean_percent": 0.0,
+        "realized_schedule_sd_pp": 0.0,
+        "dynamic_model": "constant",
+        "dynamic_rho": 0.8,
+        "dynamic_seed": 43,
+        "dynamic_interval_s": 1.0,
+        "dynamic_segment": "near"
+      },
+      "timeout": false,
+      "time_s": 9.82478655106388,
+      "throughput_mbps": 8.142670538866534
+    }
+  ]
+}
