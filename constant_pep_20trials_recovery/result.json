@@ -1,0 +1,368 @@
+{
+  "inputs": {
+    "label": "tcp-cubic_pep_constant_bw10_d20_mean2_cv0_rho0.8",
+    "protocol": "LINUX_TCP",
+    "num_trials": 20,
+    "start_time": "2026-11-21 14:42:12",
+    "data_size": 10000000,
+    "cca": "cubic",
+    "pep": true,
+    "topology": "two_segment",
+    "delay1_ms": 20,
+    "delay2_ms": 20,
+    "bw1_mbps": 10,
+    "bw2_mbps": 10,
+    "loss1_percent": "2",
+    "loss2_percent": "0",
+    "qdisc": "red",
+    "dynamic_profile": "constant",
+    "dynamic_mean_percent": 2.0,
+    "dynamic_sd_percentage_points": 0.0,
+    "dynamic_interval_s": 1.0,
+    "dynamic_seed": 42,
+    "dynamic_rho": 0.8,
+    "dynamic_segment": "near"
+  },
+  "outputs": [
+    {
+      "success": true,
+      "additional_data": {
+        "dynamic_loss_trace": "out/constant_pep_20trials_recovery/loss_trace_trial_001.csv",
+        "scheduled_loss_samples": 32,
+        "realized_schedule_mean_percent": 2.0,
+        "realized_schedule_sd_pp": 0.0,
+        "dynamic_model": "constant",
+        "dynamic_rho": 0.8,
+        "dynamic_seed": 43,
+        "dynamic_interval_s": 1.0,
+        "dynamic_segment": "near"
+      },
+      "timeout": false,
+      "time_s": 30.935630517080426,
+      "throughput_mbps": 2.5860148528677884
+    },
+    {
+      "success": true,
+      "additional_data": {
+        "dynamic_loss_trace": "out/constant_pep_20trials_recovery/loss_trace_trial_002.csv",
+        "scheduled_loss_samples": 27,
+        "realized_schedule_mean_percent": 2.0,
+        "realized_schedule_sd_pp": 0.0,
+        "dynamic_model": "constant",
+        "dynamic_rho": 0.8,
+        "dynamic_seed": 44,
+        "dynamic_interval_s": 1.0,
+        "dynamic_segment": "near"
+      },
+      "timeout": false,
+      "time_s": 26.444392564008012,
+      "throughput_mbps": 3.0252160190997746
+    },
+    {
+      "success": true,
+      "additional_data": {
+        "dynamic_loss_trace": "out/constant_pep_20trials_recovery/loss_trace_trial_003.csv",
+        "scheduled_loss_samples": 32,
+        "realized_schedule_mean_percent": 2.0,
+        "realized_schedule_sd_pp": 0.0,
+        "dynamic_model": "constant",
+        "dynamic_rho": 0.8,
+        "dynamic_seed": 45,
+        "dynamic_interval_s": 1.0,
+        "dynamic_segment": "near"
+      },
+      "timeout": false,
+      "time_s": 31.094672138104215,
+      "throughput_mbps": 2.572788021198202
+    },
+    {
+      "success": true,
+      "additional_data": {
+        "dynamic_loss_trace": "out/constant_pep_20trials_recovery/loss_trace_trial_004.csv",
+        "scheduled_loss_samples": 31,
+        "realized_schedule_mean_percent": 2.0,
+        "realized_schedule_sd_pp": 0.0,
+        "dynamic_model": "constant",
+        "dynamic_rho": 0.8,
+        "dynamic_seed": 46,
+        "dynamic_interval_s": 1.0,
+        "dynamic_segment": "near"
+      },
+      "timeout": false,
+      "time_s": 30.106045674998313,
+      "throughput_mbps": 2.6572735876248377
+    },
+    {
+      "success": true,
+      "additional_data": {
+        "dynamic_loss_trace": "out/constant_pep_20trials_recovery/loss_trace_trial_005.csv",
+        "scheduled_loss_samples": 27,
+        "realized_schedule_mean_percent": 2.0,
+        "realized_schedule_sd_pp": 0.0,
+        "dynamic_model": "constant",
+        "dynamic_rho": 0.8,
+        "dynamic_seed": 47,
+        "dynamic_interval_s": 1.0,
+        "dynamic_segment": "near"
+      },
+      "timeout": false,
+      "time_s": 26.88733800686896,
+      "throughput_mbps": 2.975378223740939
+    },
+    {
+      "success": true,
+      "additional_data": {
+        "dynamic_loss_trace": "out/constant_pep_20trials_recovery/loss_trace_trial_006.csv",
+        "scheduled_loss_samples": 27,
+        "realized_schedule_mean_percent": 2.0,
+        "realized_schedule_sd_pp": 0.0,
+        "dynamic_model": "constant",
+        "dynamic_rho": 0.8,
+        "dynamic_seed": 48,
+        "dynamic_interval_s": 1.0,
+        "dynamic_segment": "near"
+      },
+      "timeout": false,
+      "time_s": 26.447973547969013,
+      "throughput_mbps": 3.0248064130472234
+    },
+    {
+      "success": true,
+      "additional_data": {
+        "dynamic_loss_trace": "out/constant_pep_20trials_recovery/loss_trace_trial_007.csv",
+        "scheduled_loss_samples": 27,
+        "realized_schedule_mean_percent": 2.0,
+        "realized_schedule_sd_pp": 0.0,
+        "dynamic_model": "constant",
+        "dynamic_rho": 0.8,
+        "dynamic_seed": 49,
+        "dynamic_interval_s": 1.0,
+        "dynamic_segment": "near"
+      },
+      "timeout": false,
+      "time_s": 26.63221547496505,
+      "throughput_mbps": 3.003880772713108
+    },
+    {
+      "success": true,
+      "additional_data": {
+        "dynamic_loss_trace": "out/constant_pep_20trials_recovery/loss_trace_trial_008.csv",
+        "scheduled_loss_samples": 36,
+        "realized_schedule_mean_percent": 2.0,
+        "realized_schedule_sd_pp": 0.0,
+        "dynamic_model": "constant",
+        "dynamic_rho": 0.8,
+        "dynamic_seed": 50,
+        "dynamic_interval_s": 1.0,
+        "dynamic_segment": "near"
+      },
+      "timeout": false,
+      "time_s": 35.025963271036744,
+      "throughput_mbps": 2.2840199820043967
+    },
+    {
+      "success": true,
+      "additional_data": {
+        "dynamic_loss_trace": "out/constant_pep_20trials_recovery/loss_trace_trial_009.csv",
+        "scheduled_loss_samples": 31,
+        "realized_schedule_mean_percent": 2.0,
+        "realized_schedule_sd_pp": 0.0,
+        "dynamic_model": "constant",
+        "dynamic_rho": 0.8,
+        "dynamic_seed": 51,
+        "dynamic_interval_s": 1.0,
+        "dynamic_segment": "near"
+      },
+      "timeout": false,
+      "time_s": 30.784855891019106,
+      "throughput_mbps": 2.59868034735022
+    },
+    {
+      "success": true,
+      "additional_data": {
+        "dynamic_loss_trace": "out/constant_pep_20trials_recovery/loss_trace_trial_010.csv",
+        "scheduled_loss_samples": 29,
+        "realized_schedule_mean_percent": 2.0,
+        "realized_schedule_sd_pp": 0.0,
+        "dynamic_model": "constant",
+        "dynamic_rho": 0.8,
+        "dynamic_seed": 52,
+        "dynamic_interval_s": 1.0,
+        "dynamic_segment": "near"
+      },
+      "timeout": false,
+      "time_s": 28.362386082997546,
+      "throughput_mbps": 2.820637155347016
+    },
+    {
+      "success": true,
+      "additional_data": {
+        "dynamic_loss_trace": "out/constant_pep_20trials_recovery/loss_trace_trial_011.csv",
+        "scheduled_loss_samples": 31,
+        "realized_schedule_mean_percent": 2.0,
+        "realized_schedule_sd_pp": 0.0,
+        "dynamic_model": "constant",
+        "dynamic_rho": 0.8,
+        "dynamic_seed": 53,
+        "dynamic_interval_s": 1.0,
+        "dynamic_segment": "near"
+      },
+      "timeout": false,
+      "time_s": 30.057575415819883,
+      "throughput_mbps": 2.6615586551234087
+    },
+    {
+      "success": true,
+      "additional_data": {
+        "dynamic_loss_trace": "out/constant_pep_20trials_recovery/loss_trace_trial_012.csv",
+        "scheduled_loss_samples": 30,
+        "realized_schedule_mean_percent": 2.0,
+        "realized_schedule_sd_pp": 0.0,
+        "dynamic_model": "constant",
+        "dynamic_rho": 0.8,
+        "dynamic_seed": 54,
+        "dynamic_interval_s": 1.0,
+        "dynamic_segment": "near"
+      },
+      "timeout": false,
+      "time_s": 29.70807827496901,
+      "throughput_mbps": 2.692870244232701
+    },
+    {
+      "success": true,
+      "additional_data": {
+        "dynamic_loss_trace": "out/constant_pep_20trials_recovery/loss_trace_trial_013.csv",
+        "scheduled_loss_samples": 24,
+        "realized_schedule_mean_percent": 2.0,
+        "realized_schedule_sd_pp": 0.0,
+        "dynamic_model": "constant",
+        "dynamic_rho": 0.8,
+        "dynamic_seed": 55,
+        "dynamic_interval_s": 1.0,
+        "dynamic_segment": "near"
+      },
+      "timeout": false,
+      "time_s": 23.665179944131523,
+      "throughput_mbps": 3.3804940502824423
+    },
+    {
+      "success": true,
+      "additional_data": {
+        "dynamic_loss_trace": "out/constant_pep_20trials_recovery/loss_trace_trial_014.csv",
+        "scheduled_loss_samples": 32,
+        "realized_schedule_mean_percent": 2.0,
+        "realized_schedule_sd_pp": 0.0,
+        "dynamic_model": "constant",
+        "dynamic_rho": 0.8,
+        "dynamic_seed": 56,
+        "dynamic_interval_s": 1.0,
+        "dynamic_segment": "near"
+      },
+      "timeout": false,
+      "time_s": 31.101749552879483,
+      "throughput_mbps": 2.5722025657747407
+    },
+    {
+      "success": true,
+      "additional_data": {
+        "dynamic_loss_trace": "out/constant_pep_20trials_recovery/loss_trace_trial_015.csv",
+        "scheduled_loss_samples": 34,
+        "realized_schedule_mean_percent": 2.0,
+        "realized_schedule_sd_pp": 0.0,
+        "dynamic_model": "constant",
+        "dynamic_rho": 0.8,
+        "dynamic_seed": 57,
+        "dynamic_interval_s": 1.0,
+        "dynamic_segment": "near"
+      },
+      "timeout": false,
+      "time_s": 33.2948426657822,
+      "throughput_mbps": 2.4027745318711977
+    },
+    {
+      "success": true,
+      "additional_data": {
+        "dynamic_loss_trace": "out/constant_pep_20trials_recovery/loss_trace_trial_016.csv",
+        "scheduled_loss_samples": 28,
+        "realized_schedule_mean_percent": 2.0,
+        "realized_schedule_sd_pp": 0.0,
+        "dynamic_model": "constant",
+        "dynamic_rho": 0.8,
+        "dynamic_seed": 58,
+        "dynamic_interval_s": 1.0,
+        "dynamic_segment": "near"
+      },
+      "timeout": false,
+      "time_s": 27.214414195157588,
+      "throughput_mbps": 2.9396186677512555
+    },
+    {
+      "success": true,
+      "additional_data": {
+        "dynamic_loss_trace": "out/constant_pep_20trials_recovery/loss_trace_trial_017.csv",
+        "scheduled_loss_samples": 31,
+        "realized_schedule_mean_percent": 2.0,
+        "realized_schedule_sd_pp": 0.0,
+        "dynamic_model": "constant",
+        "dynamic_rho": 0.8,
+        "dynamic_seed": 59,
+        "dynamic_interval_s": 1.0,
+        "dynamic_segment": "near"
+      },
+      "timeout": false,
+      "time_s": 30.411910585826263,
+      "throughput_mbps": 2.6305483101507177
+    },
+    {
+      "success": true,
+      "additional_data": {
+        "dynamic_loss_trace": "out/constant_pep_20trials_recovery/loss_trace_trial_018.csv",
+        "scheduled_loss_samples": 28,
+        "realized_schedule_mean_percent": 2.0,
+        "realized_schedule_sd_pp": 0.0,
+        "dynamic_model": "constant",
+        "dynamic_rho": 0.8,
+        "dynamic_seed": 60,
+        "dynamic_interval_s": 1.0,
+        "dynamic_segment": "near"
+      },
+      "timeout": false,
+      "time_s": 27.580259868875146,
+      "throughput_mbps": 2.9006253160899886
+    },
+    {
+      "success": true,
+      "additional_data": {
+        "dynamic_loss_trace": "out/constant_pep_20trials_recovery/loss_trace_trial_019.csv",
+        "scheduled_loss_samples": 32,
+        "realized_schedule_mean_percent": 2.0,
+        "realized_schedule_sd_pp": 0.0,
+        "dynamic_model": "constant",
+        "dynamic_rho": 0.8,
+        "dynamic_seed": 61,
+        "dynamic_interval_s": 1.0,
+        "dynamic_segment": "near"
+      },
+      "timeout": false,
+      "time_s": 31.796342206886038,
+      "throughput_mbps": 2.51601267464893
+    },
+    {
+      "success": true,
+      "additional_data": {
+        "dynamic_loss_trace": "out/constant_pep_20trials_recovery/loss_trace_trial_020.csv",
+        "scheduled_loss_samples": 31,
+        "realized_schedule_mean_percent": 2.0,
+        "realized_schedule_sd_pp": 0.0,
+        "dynamic_model": "constant",
+        "dynamic_rho": 0.8,
+        "dynamic_seed": 62,
+        "dynamic_interval_s": 1.0,
+        "dynamic_segment": "near"
+      },
+      "timeout": false,
+      "time_s": 30.50149014312774,
+      "throughput_mbps": 2.62282267602669
+    }
+  ]
+}
