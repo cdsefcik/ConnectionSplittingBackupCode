@@ -1,0 +1,37 @@
+file,description
+charts/picoquic-bbr1_20ms_gain.png,"QUIC BBRv1, 20 ms, gain; Predicted QUIC split"
+charts/picoquic-bbr1_20ms_throughput.png,"QUIC BBRv1, 20 ms, throughput; Predicted QUIC split"
+charts/picoquic-bbr1_100ms_gain.png,"QUIC BBRv1, 100 ms, gain; Predicted QUIC split"
+charts/picoquic-bbr1_100ms_throughput.png,"QUIC BBRv1, 100 ms, throughput; Predicted QUIC split"
+charts/picoquic-bbr1_cv0.25_gain_comparison.png,Predicted QUIC split
+charts/picoquic-bbr1_cv0.5_gain_comparison.png,Predicted QUIC split
+charts/picoquic-cubic_20ms_gain.png,"QUIC CUBIC, 20 ms, gain; Predicted QUIC split"
+charts/picoquic-cubic_20ms_throughput.png,"QUIC CUBIC, 20 ms, throughput; Predicted QUIC split"
+charts/picoquic-cubic_100ms_gain.png,"QUIC CUBIC, 100 ms, gain; Predicted QUIC split"
+charts/picoquic-cubic_100ms_throughput.png,"QUIC CUBIC, 100 ms, throughput; Predicted QUIC split"
+charts/picoquic-cubic_cv0.25_gain_comparison.png,Predicted QUIC split
+charts/picoquic-cubic_cv0.5_gain_comparison.png,Predicted QUIC split
+charts/tcp-bbr_20ms_gain.png,"TCP BBR, 20 ms, gain; Measured TCP split"
+charts/tcp-bbr_20ms_throughput.png,"TCP BBR, 20 ms, throughput; Measured TCP split"
+charts/tcp-bbr_cv0.25_gain_comparison.png,Measured TCP split
+charts/tcp-cubic_20ms_gain.png,"TCP CUBIC, 20 ms, gain; Measured TCP split"
+charts/tcp-cubic_20ms_throughput.png,"TCP CUBIC, 20 ms, throughput; Measured TCP split"
+charts/tcp-cubic_100ms_gain.png,"TCP CUBIC, 100 ms, gain; Measured TCP split"
+charts/tcp-cubic_100ms_throughput.png,"TCP CUBIC, 100 ms, throughput; Measured TCP split"
+charts/tcp-cubic_cv0.25_gain_comparison.png,Measured TCP split
+charts/tcp-cubic_cv0.5_gain_comparison.png,Measured TCP split
+charts/cross_protocol_direct_mbps.png,"Descriptive comparison; TCP measured, QUIC predicted for split/gain"
+charts/cross_protocol_split_mbps.png,"Descriptive comparison; TCP measured, QUIC predicted for split/gain"
+charts/cross_protocol_gain_ratio_percent.png,"Descriptive comparison; TCP measured, QUIC predicted for split/gain"
+charts/H1_picoquic-bbr1_forest.png,Unadjusted confidence intervals; significance from Holm correction
+charts/H1_picoquic-cubic_forest.png,Unadjusted confidence intervals; significance from Holm correction
+charts/H1_tcp-bbr_forest.png,Unadjusted confidence intervals; significance from Holm correction
+charts/H1_tcp-cubic_forest.png,Unadjusted confidence intervals; significance from Holm correction
+charts/H2_picoquic-bbr1_forest.png,Unadjusted confidence intervals; significance from Holm correction
+charts/H2_picoquic-cubic_forest.png,Unadjusted confidence intervals; significance from Holm correction
+charts/H2_tcp-bbr_forest.png,Unadjusted confidence intervals; significance from Holm correction
+charts/H2_tcp-cubic_forest.png,Unadjusted confidence intervals; significance from Holm correction
+charts/tcp-cubic_loss_trace.png,"Configured schedule, not actual dropped packet fraction"
+charts/tcp-bbr_loss_trace.png,"Configured schedule, not actual dropped packet fraction"
+charts/picoquic-cubic_loss_trace.png,"Configured schedule, not actual dropped packet fraction"
+charts/picoquic-bbr1_loss_trace.png,"Configured schedule, not actual dropped packet fraction"
