@@ -1,0 +1,2 @@
+window,elapsed_s,configured_loss_percent,target_mean_percent,target_sd_pp,rho,model,interval_s,seed,segment,interfaces
+0,0.00594,2.0,2.0,0.0,0.8,constant,1.0,55,near,e1-eth0;e1-eth1

@@ -1,0 +1,65 @@
+*** Configuring hosts
+h1 h2 r1 e1 e2 
+[DEBUG] r1 pepsal -v &
+[DEBUG] h1 sysctl -w net.ipv4.tcp_congestion_control=cubic
+[DEBUG] h2 sysctl -w net.ipv4.tcp_congestion_control=cubic
+[DEBUG] r1 sysctl -w net.ipv4.tcp_congestion_control=cubic
+[DEBUG] e1 sysctl -w net.ipv4.tcp_congestion_control=cubic
+[DEBUG] e2 sysctl -w net.ipv4.tcp_congestion_control=cubic
+[DEBUG] h2 python3 webserver/http_server.py --server-ip 172.16.2.10 --certfile deps/certs/out/leaf_cert.pem --keyfile deps/certs/out/leaf_cert.key -n 10000000 &
+[DEBUG] h1 python3 webserver/http_client.py --server-ip 172.16.2.10 -n 10000000
+[DEBUG] [TCP_CLIENT] status_code=200 time_s=29.845690994057804
+[DEBUG] h1 python3 webserver/http_client.py --server-ip 172.16.2.10 -n 10000000
+[DEBUG] [TCP_CLIENT] status_code=200 time_s=27.83151325210929
+[DEBUG] h1 python3 webserver/http_client.py --server-ip 172.16.2.10 -n 10000000
+[DEBUG] [TCP_CLIENT] status_code=200 time_s=27.10723549197428
+[DEBUG] h1 python3 webserver/http_client.py --server-ip 172.16.2.10 -n 10000000
+[DEBUG] [TCP_CLIENT] status_code=200 time_s=31.202706557000056
+[DEBUG] h1 python3 webserver/http_client.py --server-ip 172.16.2.10 -n 10000000
+[DEBUG] [TCP_CLIENT] status_code=200 time_s=27.567718232050538
+[DEBUG] h1 python3 webserver/http_client.py --server-ip 172.16.2.10 -n 10000000
+[DEBUG] [TCP_CLIENT] status_code=200 time_s=26.980514724040404
+[DEBUG] h1 python3 webserver/http_client.py --server-ip 172.16.2.10 -n 10000000
+[DEBUG] [TCP_CLIENT] status_code=200 time_s=27.447031864197925
+[DEBUG] h1 python3 webserver/http_client.py --server-ip 172.16.2.10 -n 10000000
+[DEBUG] [TCP_CLIENT] status_code=200 time_s=27.787514519877732
+[DEBUG] h1 python3 webserver/http_client.py --server-ip 172.16.2.10 -n 10000000
+[DEBUG] [TCP_CLIENT] status_code=200 time_s=34.220905859954655
+[DEBUG] h1 python3 webserver/http_client.py --server-ip 172.16.2.10 -n 10000000
+[DEBUG] [TCP_CLIENT] status_code=200 time_s=29.43826626194641
+[DEBUG] h1 python3 webserver/http_client.py --server-ip 172.16.2.10 -n 10000000
+[DEBUG] [TCP_CLIENT] status_code=200 time_s=29.368136453907937
+[DEBUG] h1 python3 webserver/http_client.py --server-ip 172.16.2.10 -n 10000000
+[DEBUG] [TCP_CLIENT] status_code=200 time_s=26.132900835946202
+[DEBUG] h1 python3 webserver/http_client.py --server-ip 172.16.2.10 -n 10000000
+*** Stopping 0 controllers
+
+*** Stopping 4 links
+....
+*** Stopping 0 switches
+
+*** Stopping 5 hosts
+h1 h2 r1 e1 e2 
+*** Done
+Traceback (most recent call last):
+  File "/home/compsci/Connection-splitting Dynamic Packet Loss/emulation/main.py", line 197, in <module>
+    result = bm.run_benchmark(
+        args.trials,
+        args.timeout,
+        args.network_statistics,
+    )
+  File "/home/compsci/Connection-splitting Dynamic Packet Loss/emulation/benchmark/__init__.py", line 139, in run_benchmark
+    output = self.run_client(timeout=timeout)
+  File "/home/compsci/Connection-splitting Dynamic Packet Loss/emulation/benchmark/tcp.py", line 99, in run_client
+    timeout_flag = self.net.popen(
+        self.client,
+    ...<5 lines>...
+        timeout=timeout
+    )
+  File "/home/compsci/Connection-splitting Dynamic Packet Loss/emulation/network/__init__.py", line 288, in popen
+    for line, stream in read_subprocess_pipe(p):
+                        ~~~~~~~~~~~~~~~~~~~~^^^
+  File "/home/compsci/Connection-splitting Dynamic Packet Loss/emulation/common.py", line 77, in read_subprocess_pipe
+    ready, _, _ = select.select(streams, [], [])
+                  ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+KeyboardInterrupt
